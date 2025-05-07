@@ -166,7 +166,7 @@ https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221G3_XjfvqBf4VhH
 ## 針對流式輸出的即時性作修改
 https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221tDzqjxYxqoofSUW6jEEH_thz3DTAOG8v%22%5D,%22action%22:%22open%22,%22userId%22:%22104110992064680989478%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing
 
-## 在:strawberry:樹莓派裡面的thonny能不能裝呢?
+## 在樹莓派裡面的thonny能不能裝呢?
 卡在thonny v4.1.4 暫時不能搜尋安裝
 暫時只能手動安裝
 因為PyPI的網站策略變動的緣故
