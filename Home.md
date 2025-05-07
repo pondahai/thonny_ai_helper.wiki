@@ -162,3 +162,6 @@ https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221G3_XjfvqBf4VhH
 *   最終整理此討論大綱。
 
 這個大綱應該涵蓋了我們從需求定義到最終實現的主要步驟和遇到的挑戰。
+
+## 針對流式輸出的即時性作修改
+https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221tDzqjxYxqoofSUW6jEEH_thz3DTAOG8v%22%5D,%22action%22:%22open%22,%22userId%22:%22104110992064680989478%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing
