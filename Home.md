@@ -79,7 +79,7 @@ your-plugin-repository/
 ```
 
 ## 詳情見AI對話紀錄  
-https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221G3_XjfvqBf4VhHN54aCPpHfK8vup-WUk%22%5D,%22action%22:%22open%22,%22userId%22:%22104110992064680989478%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing, 
+https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221G3_XjfvqBf4VhHN54aCPpHfK8vup-WUk%22%5D,%22action%22:%22open%22,%22userId%22:%22104110992064680989478%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing
 
 ## 第二次AI對話的大綱如下：
 好的，這就為您整理一下我們這次開發 Thonny AI 助手外掛的討論大綱：
